@@ -9,6 +9,7 @@ https://golang.org/cmd/go/#hdr-Remote_import_paths
 | package statement | | import in client code | symbol in client code |
 | -- | -- | -- | -- |
 | `package somerepo` | | `import "github.com/user/somerepo"` | `somerepo` |
+| `package somepackage` | | `import "github.com/user/somerepo/somepackage/v7"` | `somepackage` |
 | `package assert` | | `import "github.com/stretchr/testify/assert"` | `assert` |
 | `package assert` | | `import othername "github.com/stretchr/testify/assert"` | `othername` |
 | `package quux` | | `import "github.com/user/somerepo/foo/bar"` | `quux` |
