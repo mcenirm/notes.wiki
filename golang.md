@@ -1,5 +1,7 @@
 ## naming and directory conventions
 
+https://blog.golang.org/package-names
+
 https://golang.org/cmd/go/#hdr-Import_path_syntax
 
 https://golang.org/cmd/go/#hdr-Remote_import_paths
