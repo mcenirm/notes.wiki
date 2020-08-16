@@ -56,7 +56,7 @@ func Max(xs ...int) int {
 … = Max(someSliceOfInts...)
 ```
 
-Using with `fmt.Println(a ...interface{})`:
+Using with `fmt.Println(a ...interface{})` [related SO answer](https://stackoverflow.com/a/27689178):
 
 ```go
 someStrings := []string{…}
