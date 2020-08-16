@@ -39,3 +39,30 @@ https://github.com/quii/learn-go-with-tests - TDD approach to learning Go
 ## refactoring
 
 `gofmt -r` performs rewriting? https://golang.org/cmd/gofmt/#hdr-Examples
+
+
+## variadic
+
+Using `...` with slices:
+
+```go
+func Max(xs ...int) int {
+	…
+	for _, x := range xs { … }
+	…
+}
+
+… = Max(a, b)
+… = Max(someSliceOfInts...)
+```
+
+Using with `fmt.Println(a ...interface{})`:
+
+```go
+someStrings := []string{…}
+asInterfaces := make([]interface{}, len(someStrings))
+for i, s := range someStrings {
+	asInterfaces[i] = s
+}
+fmt.Println(asInterfaces...)
+```
