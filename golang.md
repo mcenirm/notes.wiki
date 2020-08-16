@@ -66,3 +66,15 @@ for i, s := range someStrings {
 }
 fmt.Println(asInterfaces...)
 ```
+
+
+## convert string to uint
+
+```go
+valueAsUint64, err := strconv.ParseUint(someString, 0, 32)
+if err != nil {
+	// eg, value too large for 32-bit unsigned integer
+	return nil, err
+}
+valueAsUint = uint(valueAsUint64) // no need to worry about truncation?
+```
