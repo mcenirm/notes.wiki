@@ -1,3 +1,10 @@
+## important guides
+
+[Effective Go](https://golang.org/doc/effective_go.html)
+
+[Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments) - list of stock comments (like numbering jokes)
+
+
 ## naming and directory conventions
 
 https://blog.golang.org/package-names
