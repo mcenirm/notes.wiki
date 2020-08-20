@@ -1,11 +1,11 @@
 ## loglevel
 
-| test    | QUIET   | FATAL    | ERROR   | INFO       | VERBOSE   | DEBUG      | DEBUG2    | DEBUG3     |
-| ------- | ------- | -------- | ------- | ---------- | --------- | ---------- | --------- | ---------- |
-| banner  | ❌ none | ❌ none | ❌ none | ✔️ stderr | ✔️ stderr | ✔️ stderr | ✔️ stderr | ✔️ stderr |
-| timeout | ❌ none | ❌ none | ✔️ log (ssh) | ✔️ log (ssh) | ✔️ log (ssh) | ✔️ log (ssh,debug1) | ✔️ log (ssh,debug1) | ✔️ log (ssh,debug1) |
-| not resolve | ❌ none | ❌ none | ✔️ log  | ✔️ log | ✔️ log | ✔️ log | ✔️ log | ✔️ log |
-| bad login | ❌ none | ✔️ log  | ✔️ log | ✔️ log | ✔️ log | ✔️ log | ✔️ log | ✔️ log |
+| test    | QUIET   | FATAL    | ERROR   | INFO       |
+| ------- | ------- | -------- | ------- | ---------- |
+| banner  | ❌ none | ❌ none | ❌ none | ✔️ stderr |
+| timeout | ❌ none | ❌ none | ✔️ log | ✔️ log |
+| not resolve | ❌ none | ❌ none |✔️ log | ✔️ log |
+| bad login | ❌ none |✔️ log | ✔️ log | ✔️ log |
 
 Goofy bash snippet for figuring this out:
 ```shell
@@ -13,7 +13,7 @@ Goofy bash snippet for figuring this out:
   for h in NORMAL TIMEOUT NONAME BADLOGIN@NORMAL
   do
     i=0
-    for d in QUIET FATAL ERROR INFO VERBOSE DEBUG DEBUG2 DEBUG3
+    for d in QUIET FATAL ERROR INFO # VERBOSE DEBUG DEBUG2 DEBUG3
     do
       let ++i
       f=$h.$i.$d
