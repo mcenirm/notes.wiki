@@ -36,3 +36,12 @@ pantoufler
 t'époustoufler
 / # 
 ```
+
+
+## useradd will not create a home directory for a system account
+
+At least this is true for RHEL 7 (and ___?), so be sure to include the `--create-home` (`-m`) option.
+
+```shell
+sudo useradd --user-group --system --base-dir /var/lib --create-home --comment 'SOME COMMENT' SOMESYSTEMUSER
+```
