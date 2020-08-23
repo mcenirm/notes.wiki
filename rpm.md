@@ -16,3 +16,14 @@ cp "%{S:0}" ./
 sha256sum -c "%{S:1}"
 %setup -q ...
 ```
+
+Found at: https://github.com/rpm-software-management/rpm/blob/145b5f87404e4c811b36bebd34e5602d08debc99/doc/manual/macros#L100
+
+
+## RPM references
+
+* https://github.com/rpm-software-management/rpm
+* http://ftp.rpm.org/max-rpm/index.html
+* https://docs.fedoraproject.org/en-US/Fedora_Draft_Documentation/0.1/html-single/RPM_Guide/index.html
+* http://rpm.org/documentation.html
+* https://rpm-packaging-guide.github.io
