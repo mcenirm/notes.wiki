@@ -5,3 +5,5 @@
 ```shell
 find -type d -name '*.git' -prune -print0 | xargs -r -0 -IX bash -c "git --git-dir='X' log --pretty=oneline --all --full-history -- '*an-example-file*' | grep -q . && echo 'X'"
 ```
+
+https://stackoverflow.com/a/7203551/11423680
