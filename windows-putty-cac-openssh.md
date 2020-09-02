@@ -2,7 +2,7 @@
 
 | Solution | Client | Agent |
 | -- | -- | -- |
-| [benpye/wsl-ssh-pageant](https://github.com/benpye/wsl-ssh-pageant) | Microsoft openssh<br>WSL openssh | Pageant |
+| [benpye/wsl-ssh-pageant](https://github.com/benpye/wsl-ssh-pageant) | Microsoft openssh, WSL openssh | Pageant |
 | [ndbeals/winssh-pageant](https://github.com/ndbeals/winssh-pageant) | Putty, Pageant | Microsoft openssh ssh-agent |
 
 Example walkthroughs:
