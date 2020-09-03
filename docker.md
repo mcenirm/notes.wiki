@@ -1,5 +1,7 @@
 ## macOS and XQuartz and Docker for Mac
 
+TODO figure out how to get the "xhost +«IPADDR»" working correctly
+
 ```shell
 # allow network connections
 defaults write org.macosforge.xquartz.X11 nolisten_tcp -boolean false
