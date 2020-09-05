@@ -7,3 +7,12 @@ find -type d -name '*.git' -prune -print0 | xargs -r -0 -IX bash -c "git --git-d
 ```
 
 https://stackoverflow.com/a/7203551/11423680
+
+
+## change default branch name
+
+```shell
+git config --global init.defaultBranch main
+```
+
+https://stackoverflow.com/a/62983443
