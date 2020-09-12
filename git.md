@@ -16,3 +16,10 @@ git config --global init.defaultBranch main
 ```
 
 https://stackoverflow.com/a/62983443
+
+
+## show ignored files
+
+`git status --ignored`
+
+https://stackoverflow.com/q/466764
