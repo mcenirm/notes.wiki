@@ -28,6 +28,8 @@ $PSScriptRoot
 
    ```powershell
    #Requires -RunAsAdministrator
+   $opsg = 'OfflinePowerShellGet'
+   $offline = 'X:\offline'
    Install-PowerShellGetOffline -LocalFolder $offline\$opsg
    ```
 
