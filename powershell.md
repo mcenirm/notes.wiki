@@ -32,6 +32,7 @@ $PSScriptRoot
    #Requires -RunAsAdministrator
    $opsg = 'OfflinePowerShellGet'
    $offline = 'X:\offline'
+   $repo = '\\localhost\X$\offline\repo'
    Install-PowerShellGetOffline -LocalFolder $offline\$opsg
    Install-Package -Name PSDscResources,Carbon -Source $repo
    ```
